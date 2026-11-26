@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Support Resolver",
+  "description": "Autonomous AI support agent for H9loop (www.h9loop.com) resolving refund, billing, access, and account requests with POPIA compliance and human oversight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
